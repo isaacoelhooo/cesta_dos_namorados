@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        45deg,
+       #c43391,
+       #d1e05d,
+       #fce7f3
+    );
+    color: #4a1c2a;
+}
+
+header {
+    background-color: #be112c;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 42px;
+}
+
+header p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background-color: #881312;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+    gap: 30px;
+}
+
+.texto-banner {
+    width: 50%;
+}
+
+.texto-banner h2 {
+    font-size: 36px;
+    color: #b8325f;
+    margin-bottom: 15px;
+}
+
+.texto-banner p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.texto-banner button {
+    background-color: #b8325f;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.banner img {
+    width: 45%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.produtos {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px;
+}
+
+.card {
+    width: 300px;
+    background-color:#ffffff;
+    border: 2px solid #fecdd3;
+    padding: 20px;
+    text-align: center;
+    border-radius: 15px;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.card h3 {
+    color: #b8325f;
+    margin: 15px 0 10px;
+}
+
+.card p {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.card span {
+    display: block;
+    font-size: 24px;
+    color: #16a12a;
+    font-weight: bold ;
+    margin-bottom: 15px;
+}
+
+.card button {
+    background-color: #e11d12;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #be112c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+ 
+@media(max-width: 600px){
+    h1{
+        font-size: 30px;
+    }
+    nav {
+    display: flex;
+    justify-content: center;    
+    flex-direction: column;
+    }
+    .banner img{
+        width: 0.1px;
+        height: 0.1px;
+    }
+    .produtos{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    footer{
+        display: flex;
+        justify-content: left;
+    }
+    header{
+        display: flex;
+        align-items: start;
+    }
+}
+
